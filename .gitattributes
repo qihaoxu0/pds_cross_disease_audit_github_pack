@@ -1,0 +1,6 @@
+# Preserve file bytes for digest checks on all operating systems.
+*.csv -text
+*.py -text
+*.md text eol=lf
+*.cff text eol=lf
+*.txt text eol=lf

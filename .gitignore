@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Raw third-party datasets (do not redistribute)
+raw_data/
+TCM-SD/
+MTCMB/
+
+# Large model checkpoints
+checkpoints/
+*.bin
+*.pt
+*.safetensors
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local submission materials, source records, caches and credentials
+01_JMS_v21_Final_Submission/
+02_Uploaded_v20_Originals/
+*.doc
+*.docx
+*.docm
+*.pdf
+*.zip
+*.tar
+*.7z
+*.gz
+*.jsonl
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.pth
+*.ckpt
+*.pem
+*.key
+.env
+.env.*
+*.log

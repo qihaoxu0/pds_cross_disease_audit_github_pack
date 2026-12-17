@@ -1,0 +1,12 @@
+family,encoder,view,training_seed,target_set,method,budget,balanced_loss_0.25,delta_vs_reject_all
+fine,mmbert,exam,20261026,holdout_cough_records,original_centered_confidence,0.2,0.2418458875921054,-0.008154112407894598
+fine,mmbert,exam,20261026,holdout_cough_records,ranked_confidence,0.2,0.2418458875921054,-0.008154112407894598
+fine,mmbert,exam,20261026,holdout_cough_records,joint_min_rank,0.2,0.24851513158216076,-0.0014848684178392357
+frozen,mmbert,exam,,holdout_vertigo_records,similarity_only,0.4,0.24338412690627992,-0.006615873093720082
+frozen,mmbert,exam,,holdout_vertigo_records,joint_min_rank,0.2,0.24508446951271984,-0.004915530487280162
+frozen,mmbert,exam,,holdout_vertigo_records,joint_min_rank,0.4,0.24072035382739077,-0.009279646172609235
+frozen,mmbert,exam,,holdout_vertigo_records,joint_min_rank,0.6,0.24256584685349147,-0.007434153146508526
+frozen,mmbert,full,,holdout_vertigo_records,original_centered_confidence,0.2,0.2473232516742061,-0.0026767483257938984
+frozen,mmbert,full,,holdout_vertigo_records,ranked_confidence,0.2,0.24640641873254093,-0.0035935812674590673
+fine,mmbert,full,20261024,holdout_wheeze_records,original_centered_confidence,0.2,0.24548296215421025,-0.004517037845789745
+fine,mmbert,full,20261024,holdout_wheeze_records,ranked_confidence,0.2,0.2453291964828916,-0.004670803517108413

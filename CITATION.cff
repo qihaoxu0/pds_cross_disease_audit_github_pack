@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this auditing framework or code, please cite the following paper."
+title: "Auditing Cross-Disease Transfer and Selective Abstention in Clinical Text Classifiers for Phlegm-Dampness Syndrome"
+type: software
+authors:
+  - family-names: "Fang"
+    given-names: "Weiwei"
+    orcid: "https://orcid.org/0000-0003-4176-7075"
+    affiliation: "College of Information Engineering, Hubei University of Chinese Medicine; Hubei Shizhen Laboratory"
+  - family-names: "Xu"
+    given-names: "Qihao"
+    orcid: "https://orcid.org/0000-0002-2786-1113"
+    email: "xuqihao@hbucm.edu.cn"
+    affiliation: "College of Information Engineering, Hubei University of Chinese Medicine; Hubei Shizhen Laboratory"
+license: MIT
+keywords:
+  - Phlegm-dampness syndrome
+  - Electronic clinical record text
+  - Domain shift
+  - Syndrome subtype coverage
+  - Selective classification
+  - Clinical natural language processing
+repository-code: "https://github.com/qihaoxu0/pds_cross_disease_audit_github_pack"

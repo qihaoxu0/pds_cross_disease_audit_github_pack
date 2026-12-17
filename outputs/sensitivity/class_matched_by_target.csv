@@ -1,0 +1,6 @@
+target,n,lower_vs_global,lower_vs_class_random,tie_vs_class_random,higher_vs_class_random,class_ordering_ci_lower_above_zero,mean_within_class_gain,mean_class_allocation_gain
+All shifted,40,21,23,9,8,14,0.008320270588137248,-0.0013304276388151764
+MTCMB100_using_internal_source,10,0,0,9,1,0,-5.8650080423994225e-06,-0.00032272206753259367
+holdout_cough_records,10,6,9,0,1,6,0.01505813968626818,-0.006520956846842485
+holdout_vertigo_records,10,5,7,0,3,5,0.011679655190212485,-0.007991168864749865
+holdout_wheeze_records,10,10,7,0,3,3,0.0065491524841107315,0.009513137223864238
